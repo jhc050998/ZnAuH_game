@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cgsggivu3nv1f"]
+
+[ext_resource type="AudioStream" uid="uid://de0poe7oif0o6" path="res://assets/music/chibi-robot-b.ogg" id="1_05ggv"]
+
+[node name="Music" type="AudioStreamPlayer2D" unique_id=552359961]
+stream = ExtResource("1_05ggv")
+autoplay = true
+bus = &"Music"

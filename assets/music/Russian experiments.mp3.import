@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://8e1eb2hhiol7"
+path="res://.godot/imported/Russian experiments.mp3-2bced23fb3296a710b5ad3f02dbb8875.mp3str"
+
+[deps]
+
+source_file="res://assets/music/Russian experiments.mp3"
+dest_files=["res://.godot/imported/Russian experiments.mp3-2bced23fb3296a710b5ad3f02dbb8875.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

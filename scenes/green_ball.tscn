@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cm2k1ipywjpkf"]
+
+[ext_resource type="Texture2D" uid="uid://dlgdyhme52vvr" path="res://assets/sprites/green_ball.png" id="1_aqdui"]
+[ext_resource type="Script" uid="uid://dj5y20dd3pcs2" path="res://scripts/green_ball.gd" id="1_s6eur"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_s6eur"]
+radius = 8.0
+
+[node name="GreenBall" type="Area2D" unique_id=1492135784]
+script = ExtResource("1_s6eur")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1707663353]
+texture = ExtResource("1_aqdui")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1659580206]
+shape = SubResource("CircleShape2D_s6eur")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

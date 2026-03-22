@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://b036uiwy1um7p"]
+
+[ext_resource type="Script" uid="uid://dmjgemrwu17kd" path="res://scripts/start_menu.gd" id="1_ouf4f"]
+[ext_resource type="PackedScene" uid="uid://c2kassat6ag4b" path="res://scenes/background.tscn" id="2_thu50"]
+
+[node name="startMenu" type="Node2D" unique_id=986363539]
+script = ExtResource("1_ouf4f")
+
+[node name="reimu" type="Button" parent="." unique_id=266924871]
+offset_left = 481.0
+offset_top = 204.0
+offset_right = 685.0
+offset_bottom = 295.0
+theme_override_font_sizes/font_size = 48
+text = "Reimu"
+
+[node name="quit" type="Button" parent="." unique_id=1074446039]
+offset_left = 481.0
+offset_top = 366.0
+offset_right = 685.0
+offset_bottom = 457.0
+theme_override_font_sizes/font_size = 48
+text = "Quit"
+
+[node name="Background" parent="." unique_id=1019673925 instance=ExtResource("2_thu50")]
+
+[connection signal="pressed" from="reimu" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="reimu" to="." method="_on_reimu_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]

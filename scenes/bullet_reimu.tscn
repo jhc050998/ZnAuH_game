@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b1dg3mrgxax4s"]
+
+[ext_resource type="Texture2D" uid="uid://8djkq7lohmhw" path="res://assets/sprites/bullet_spell.png" id="1_44gmy"]
+[ext_resource type="Script" uid="uid://ch14ss4wbp4vi" path="res://scripts/bullet_reimu.gd" id="1_8176j"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8176j"]
+size = Vector2(11, 8)
+
+[node name="Bullet" type="Area2D" unique_id=1675563108]
+script = ExtResource("1_8176j")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=239043785]
+texture = ExtResource("1_44gmy")
+
+[node name="AttackColl" type="CollisionShape2D" parent="." unique_id=566830560]
+position = Vector2(2.5, 0)
+shape = SubResource("RectangleShape2D_8176j")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

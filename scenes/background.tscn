@@ -1,0 +1,36 @@
+[gd_scene load_steps=5 format=3 uid="uid://c2kassat6ag4b"]
+
+[ext_resource type="Script" uid="uid://cubyaxynsj4y0" path="res://scripts/background.gd" id="1_cbsqf"]
+[ext_resource type="Texture2D" uid="uid://cql02nll1s6fo" path="res://assets/background/background_layer_1.png" id="1_jougr"]
+[ext_resource type="Texture2D" uid="uid://egtyv0e35d6s" path="res://assets/background/background_layer_2.png" id="2_cbsqf"]
+[ext_resource type="Texture2D" uid="uid://dfvcuaol0anb" path="res://assets/background/background_layer_3.png" id="3_wisxt"]
+
+[node name="Background" type="ParallaxBackground"]
+script = ExtResource("1_cbsqf")
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="BackgroundLayer1" type="Sprite2D" parent="ParallaxLayer"]
+scale = Vector2(3.6, 3.6)
+texture = ExtResource("1_jougr")
+centered = false
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.5, 0.5)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="BackgroundLayer2" type="Sprite2D" parent="ParallaxLayer2"]
+scale = Vector2(3.6, 3.6)
+texture = ExtResource("2_cbsqf")
+centered = false
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.8, 0.8)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="BackgroundLayer3" type="Sprite2D" parent="ParallaxLayer3"]
+scale = Vector2(3.6, 3.6)
+texture = ExtResource("3_wisxt")
+centered = false
